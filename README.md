@@ -4,39 +4,44 @@
 
 # Rohit Sahera
 
-Independent builder and writer exploring **machine learning**, **data science**, and **small, durable software tools**. I run [rohitsahera.com](https://rohitsahera.com/) — a quiet digital garden for visual ML explainers, practical experiments, and weekly AI dispatches.
+Independent builder and writer exploring **machine learning**, **data science**, and **small, durable software tools**. I run [rohitsahera.com](https://rohitsahera.com/) — a quiet digital garden for worked visual ML explainers, practical experiments, and weekly AI dispatches.
 
-[Website](https://rohitsahera.com/) · [Project Showcase](https://github.com/RohitSahera/showcase) · [Instagram](https://www.instagram.com/rohit_sahera/)
+[Website](https://rohitsahera.com/) · [Study Clock](https://github.com/RohitSahera/study-clock) · [Gradient Descent Guide](https://github.com/RohitSahera/gradient-descent-guide) · [Instagram](https://www.instagram.com/rohit_sahera/)
 
 ---
 
-### Selected builds
+### Open-source code
 
-Full visual previews, architecture notes, and technical breakdowns live in **[RohitSahera/showcase](https://github.com/RohitSahera/showcase)**.
+Real, runnable repositories with no fluff — clone, inspect, test, or deploy them directly.
 
-| Project | What it does | Stack |
+| Repository | What it does | Stack |
 | :--- | :--- | :--- |
-| **[My Library](https://github.com/RohitSahera/showcase#my-library)** | Personal digital library and reader with reading progress sync, journal, stats, typing practice, and local Kokoro TTS narration. | Cloudflare Workers · R2 · JS |
-| **[Home Helper](https://github.com/RohitSahera/showcase#home-helper)** | Property, tenant, and rental operations system with meter-delta electricity billing, integer-paise ledger, document vault, and audit logs. | Cloudflare Workers · D1 · R2 |
-| **[Study Clock](https://github.com/RohitSahera/showcase#study-clock)** | Distraction-free study stopwatch, task time tracker, and weekly focus insights workspace. | Cloudflare Workers · R2 · Node tests |
-| **[Fun Clock](https://github.com/RohitSahera/showcase#fun-clock)** | Personal leisure and healthier-life stopwatch designed as an evidence-based balance lab. | Cloudflare Workers · R2 · Node tests |
-| **[Gradient Descent Guide](https://github.com/RohitSahera/showcase#gradient-descent-visual-guide)** | Interactive machine learning lab teaching batch gradient descent on a live five-point linear regression example. | WordPress Plugin · JS · Math |
-| **[AI, This Week](https://github.com/RohitSahera/showcase#ai-this-week)** | Custom editorial broadsheet system for publishing curated weekly AI dispatches without visual clutter. | WordPress Plugin · PHP · Editorial CSS |
+| **[study-clock](https://github.com/RohitSahera/study-clock)** | Self-hostable study stopwatch, Focus Lab analytics, task tracker, CSV import/export, PBKDF2 PIN auth, and optional RPG companion. **10/10 automated tests passing.** | Cloudflare Workers · R2 · JS · Node |
+| **[gradient-descent-guide](https://github.com/RohitSahera/gradient-descent-guide)** | Interactive WordPress plugin (v1.4.1) embedding a live 5-point linear regression & batch gradient descent lab with real parameter updates and loss computation. | PHP · JavaScript · Data Viz |
+| **[showcase](https://github.com/RohitSahera/showcase)** | Visual index and technical notes across current public builds and editorial systems. | Docs · Assets |
+
+---
+
+### Also building (private / personal)
+
+- **My Library** — Personal digital reader and library running on Cloudflare Workers & R2 with reading progress sync, journal, stats, typing practice, and local Kokoro TTS narration.
+- **Home Helper** — Private personal utility built on Cloudflare Workers, D1, and R2. *(Kept private.)*
 
 ---
 
 ### Writing at [rohitsahera.com](https://rohitsahera.com/)
 
-- **[Gradient descent: finding the way down](https://rohitsahera.com/)** — A worked visual guide showing how models step downhill on loss by updating slope (`m`) and intercept (`b`) directly from data.
-- **[One Cup at a Time](https://rohitsahera.com/)** — A practical, story-driven field note exploring machine learning intuition through a café recipe experiment.
-- **[AI, This Week](https://rohitsahera.com/)** — Curated weekly broadsheet editions separating durable signal from noise across AI, ML, and data science.
+- **[Gradient descent: finding the way down](https://rohitsahera.com/gradient-descent/)** — Worked visual guide showing how models step downhill on loss by updating slope (`m`) and intercept (`b`) directly from data.
+- **[One Cup at a Time](https://rohitsahera.com/one-cup-at-a-time/)** — Practical, story-driven field note exploring machine learning intuition through a café recipe experiment.
+- **[AI, This Week](https://rohitsahera.com/ai-this-week-7-20-dec-2026/)** — Curated broadsheet editions separating durable signal from noise across AI, ML, and data science.
+  - [Edition 03 (7–20 Dec 2026)](https://rohitsahera.com/ai-this-week-7-20-dec-2026/) · [Edition 02 (30 Nov–6 Dec 2026)](https://rohitsahera.com/ai-this-week-30-nov-6-dec-2026/) · [Edition 01 (23–29 Nov 2026)](https://rohitsahera.com/ai-this-week-23-29-november-2026/)
 
 ---
 
-### How I like to build
+### How I build
 
-- **Small and sharp:** single-purpose edge apps on Cloudflare Workers, D1, and R2 rather than heavy frameworks when they aren't needed.
-- **Data you can trust:** explicit constraints, integer currency math, audit logs, and tests around core calculations.
-- **Clarity over noise:** calm interfaces and visual explanations that make complex ideas easier to feel and inspect.
+- **Real code over demos:** ship working edge apps and explainers with tests (`node --test`), explicit constraints, and clean deploy steps.
+- **Small and sharp:** Cloudflare Workers, D1, and R2 when a single-purpose tool beats a heavy framework.
+- **Clarity over noise:** calm interfaces and visual explanations that make complex ideas easier to inspect.
 
-<sub>© Rohit Sahera · Find me on <a href="https://rohitsahera.com/">rohitsahera.com</a> and <a href="https://www.instagram.com/rohit_sahera/">Instagram</a></sub>
+<sub>© Rohit Sahera · <a href="https://rohitsahera.com/">rohitsahera.com</a> · <a href="https://www.instagram.com/rohit_sahera/">Instagram</a></sub>
